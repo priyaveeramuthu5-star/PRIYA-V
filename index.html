@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priya V - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0077cc; /* Blue Background */
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 30px;
+      background: #005fa3;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 5px 0;
+    }
+    nav {
+      background: #003f66;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .card {
+      background: #fff;
+      color: #333;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    h2 {
+      color: #005fa3;
+    }
+    footer {
+      background: #003f66;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    footer p {
+      margin: 0;
+    }
+    button {
+      background: #0077cc;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Priya V</h1>
+    <p>BCA 2nd Year | Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>I am Priya V, currently studying BCA (2nd year) at Arcot Sri Mahalakshmi Women's College, Villapakkam. I am passionate about technology, creativity, and continuous learning.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="card">
+      <h2>My Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="card">
+      <h2>Hobbies</h2>
+      <p>Writing ✍️, Speaking 🎤, Sleeping 😴, Dancing 💃</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="card">
+      <h2>Education</h2>
+      <p>BCA Department, 2nd Year, Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="card">
+      <h2>Certificates</h2>
+      <p>Beautician Course Certificate</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:priyaveeramuthu5@gmail.com">priyaveeramuthu5@gmail.com</a></p>
+      <p>Phone: 8248716224</p>
+      <button onclick="showMessage()">Click Me</button>
+      <p id="msg"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Priya V | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerText = "Thank you for visiting my portfolio! 😊";
+    }
+  </script>
+
+</body>
+</html>
